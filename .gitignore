@@ -1,0 +1,4 @@
+.DS_Store
+*.env
+.env.*
+competitor-watch-*.html
