@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Моніторинг конкурентів</title>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitor Watch</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#12131a;--cream:#f5f3ec;--lime:#d4f25a;--grey:#4a4b55;--line:#d9d6cb;--head:Craftwork,Onest,sans-serif}
@@ -44,21 +44,75 @@ span{background:var(--cream);width:fit-content}span.hot{background:var(--lime)}
 @media(max-width:700px){main{padding-top:16px}.brand{font-size:16px;gap:8px}.brand div{width:32px;height:32px;font-size:21px;border-radius:10px}#demo{font-size:11px;padding:6px 8px}.label{margin-top:24px}section{gap:8px;margin:18px 0 8px}article{padding:14px;border-radius:18px}article strong{font-size:34px}article small{font-size:12px}aside{padding:20px;gap:14px}aside b{padding-right:70px;min-height:80px;font-size:20px}aside img{height:80px;top:18px;right:12px;transform:none}aside p{font-size:14px}.line{display:block}h2{font-size:29px;margin:24px 0 4px}nav{margin:14px 0;gap:5px}button{padding:8px 11px;font-size:13px}summary{grid-template-columns:1fr auto;gap:8px;padding:16px}summary p{grid-row:2;grid-column:1/-1}summary span{grid-row:3}summary:after{grid-column:2;grid-row:1}}
 </style>
 <main>
-<header><div class="brand"><div>/r</div>Alina Runs Agents</div> <b id="demo">Вигадані дані</b></header>
-<div class="label">Моніторинг конкурентів</div>
+<header><div class="brand"><div>/r</div>Alina Runs Agents</div> <b id="demo">Sample data</b></header>
+<div class="label">Competitor Watch</div>
 <h1 id="title"></h1><p class="muted" id="period"></p>
 <section id="metrics"></section>
-<aside><b id="lead"></b><p id="action"></p><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMCAwIDI2MCAzMTAiIHdpZHRoPSI1MTIiIGhlaWdodD0iNjEwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItCo0IbRiNC60LAiPgo8ZGVmcz48Y2xpcFBhdGggaWQ9ImNsaWRlYSI+PHBhdGggZD0iTTEyMCA3MCBDIDE3OCA3MCAyMTAgMTQwIDIwNiAyMDUgQyAyMDIgMjYyIDE2NiAyOTIgMTIwIDI5MiBDIDc0IDI5MiAzOCAyNjIgMzQgMjA1IEMgMzAgMTQwIDYyIDcwIDEyMCA3MCBaIj48L3BhdGg+PC9jbGlwUGF0aD48L2RlZnM+CjxlbGxpcHNlIGN4PSI5NiIgY3k9IjI5NiIgcng9IjE2IiByeT0iNyIgZmlsbD0iIzEyMTMxQSI+PC9lbGxpcHNlPjxlbGxpcHNlIGN4PSIxNDQiIGN5PSIyOTYiIHJ4PSIxNiIgcnk9IjciIGZpbGw9IiMxMjEzMUEiPjwvZWxsaXBzZT4KPHBhdGggZD0iTTQwIDIxMCBMIDE2IDIzOCIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PC9wYXRoPgo8cGF0aCBkPSJNMTIwIDcwIEMgMTc4IDcwIDIxMCAxNDAgMjA2IDIwNSBDIDIwMiAyNjIgMTY2IDI5MiAxMjAgMjkyIEMgNzQgMjkyIDM4IDI2MiAzNCAyMDUgQyAzMCAxNDAgNjIgNzAgMTIwIDcwIFoiIGZpbGw9IiNGRkI0OUEiPjwvcGF0aD4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaWRlYSkiPjxwYXRoIGQ9Ik0xNCAxODggYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTU0IDE4OCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNOTQgMTg4IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xMzQgMTg4IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xNzQgMTg4IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0yMTQgMTg4IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0zNCAyMTIgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTc0IDIxMiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTE0IDIxMiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTU0IDIxMiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTk0IDIxMiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMjM0IDIxMiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTQgMjM2IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik01NCAyMzYgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTk0IDIzNiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTM0IDIzNiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTc0IDIzNiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMjE0IDIzNiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMzQgMjYwIGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik03NCAyNjAgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTExNCAyNjAgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTE1NCAyNjAgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTE5NCAyNjAgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTIzNCAyNjAgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTE0IDI4NCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNNTQgMjg0IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik05NCAyODQgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTEzNCAyODQgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTE3NCAyODQgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTIxNCAyODQgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PC9nPgo8cGF0aCBkPSJNMTIwIDcwIEMgMTc4IDcwIDIxMCAxNDAgMjA2IDIwNSBDIDIwMiAyNjIgMTY2IDI5MiAxMjAgMjkyIEMgNzQgMjkyIDM4IDI2MiAzNCAyMDUgQyAzMCAxNDAgNjIgNzAgMTIwIDcwIFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI1Ij48L3BhdGg+CjxwYXRoIGQ9Ik04MCA4NCBWIDM0IGEgOSA5IDAgMCAxIDE4IDAgViA2MiBoIDEzIFYgMzQgYSA5IDkgMCAwIDEgMTggMCBWIDYyIGggMTMgViAzNCBhIDkgOSAwIDAgMSAxOCAwIFYgODQgYSA4IDggMCAwIDEgLTggOCBIIDg4IGEgOCA4IDAgMCAxIC04IC04IFoiIGZpbGw9IiNENEYyNUEiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+CjxlbGxpcHNlIGN4PSIxMDIiIGN5PSIxNTAiIHJ4PSI2LjUiIHJ5PSI5IiBmaWxsPSIjMTIxMzFBIj48L2VsbGlwc2U+PGVsbGlwc2UgY3g9IjEzOCIgY3k9IjE1MCIgcng9IjYuNSIgcnk9IjkiIGZpbGw9IiMxMjEzMUEiPjwvZWxsaXBzZT4KPHBhdGggZD0iTTEwNiAxNzIgcSAxNCAxNCAyOCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjwvcGF0aD4KPHBhdGggZD0iTTIwMCAxOTggTCAyMjIgMTQ2IiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48L3BhdGg+PGNpcmNsZSBjeD0iMjI4IiBjeT0iMTI2IiByPSIxMSIgZmlsbD0iI0Q0RjI1QSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQuNSI+PC9jaXJjbGU+CjxwYXRoIGQ9Ik0yMDYgNDAgQyAyMDggNTggMjE0IDY0IDIzMiA2NiBDIDIxNCA2OCAyMDggNzQgMjA2IDkyIEMgMjA0IDc0IDE5OCA2OCAxODAgNjYgQyAxOTggNjQgMjA0IDU4IDIwNiA0MFoiIGZpbGw9IiM1QjRCRTAiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD4KPC9zdmc+"></aside>
-<div class="line"><h2>Конкуренти</h2><small>Натисніть на рядок, щоб побачити деталі</small></div>
+<aside><b id="lead"></b><p id="action"></p><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMCAwIDI2MCAzMTAiIHdpZHRoPSI1MTIiIGhlaWdodD0iNjEwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkFsaW5hIFJ1bnMgQWdlbnRzIG1hc2NvdCI+CjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpZGVhIj48cGF0aCBkPSJNMTIwIDcwIEMgMTc4IDcwIDIxMCAxNDAgMjA2IDIwNSBDIDIwMiAyNjIgMTY2IDI5MiAxMjAgMjkyIEMgNzQgMjkyIDM4IDI2MiAzNCAyMDUgQyAzMCAxNDAgNjIgNzAgMTIwIDcwIFoiPjwvcGF0aD48L2NsaXBQYXRoPjwvZGVmcz4KPGVsbGlwc2UgY3g9Ijk2IiBjeT0iMjk2IiByeD0iMTYiIHJ5PSI3IiBmaWxsPSIjMTIxMzFBIj48L2VsbGlwc2U+PGVsbGlwc2UgY3g9IjE0NCIgY3k9IjI5NiIgcng9IjE2IiByeT0iNyIgZmlsbD0iIzEyMTMxQSI+PC9lbGxpcHNlPgo8cGF0aCBkPSJNNDAgMjEwIEwgMTYgMjM4IiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48L3BhdGg+CjxwYXRoIGQ9Ik0xMjAgNzAgQyAxNzggNzAgMjEwIDE0MCAyMDYgMjA1IEMgMjAyIDI2MiAxNjYgMjkyIDEyMCAyOTIgQyA3NCAyOTIgMzggMjYyIDM0IDIwNSBDIDMwIDE0MCA2MiA3MCAxMjAgNzAgWiIgZmlsbD0iI0ZGQjQ5QSI+PC9wYXRoPgo8ZyBjbGlwLXBhdGg9InVybCgjY2xpZGVhKSI+PHBhdGggZD0iTTE0IDE4OCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNNTQgMTg4IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik05NCAxODggYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTEzNCAxODggYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTE3NCAxODggYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTIxNCAxODggYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTM0IDIxMiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNNzQgMjEyIGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xMTQgMjEyIGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xNTQgMjEyIGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xOTQgMjEyIGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzQgMjEyIGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xNCAyMzYgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTU0IDIzNiBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNOTQgMjM2IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xMzQgMjM2IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0xNzQgMjM2IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0yMTQgMjM2IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik0zNCAyNjAgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTc0IDI2MCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTE0IDI2MCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTU0IDI2MCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTk0IDI2MCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMjM0IDI2MCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTQgMjg0IGMgMiAyNCAzOCAyNCA0MCAwIiBmaWxsPSIjRjc5QTdFIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPjxwYXRoIGQ9Ik01NCAyODQgYyAyIDI0IDM4IDI0IDQwIDAiIGZpbGw9IiNGNzlBN0UiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48L3BhdGg+PHBhdGggZD0iTTk0IDI4NCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTM0IDI4NCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMTc0IDI4NCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48cGF0aCBkPSJNMjE0IDI4NCBjIDIgMjQgMzggMjQgNDAgMCIgZmlsbD0iI0Y3OUE3RSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD48L2c+CjxwYXRoIGQ9Ik0xMjAgNzAgQyAxNzggNzAgMjEwIDE0MCAyMDYgMjA1IEMgMjAyIDI2MiAxNjYgMjkyIDEyMCAyOTIgQyA3NCAyOTIgMzggMjYyIDM0IDIwNSBDIDMwIDE0MCA2MiA3MCAxMjAgNzAgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjUiPjwvcGF0aD4KPHBhdGggZD0iTTgwIDg0IFYgMzQgYSA5IDkgMCAwIDEgMTggMCBWIDYyIGggMTMgViAzNCBhIDkgOSAwIDAgMSAxOCAwIFYgNjIgaCAxMyBWIDM0IGEgOSA5IDAgMCAxIDE4IDAgViA4NCBhIDggOCAwIDAgMSAtOCA4IEggODggYSA4IDggMCAwIDEgLTggLTggWiIgZmlsbD0iI0Q0RjI1QSIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvcGF0aD4KPGVsbGlwc2UgY3g9IjEwMiIgY3k9IjE1MCIgcng9IjYuNSIgcnk9IjkiIGZpbGw9IiMxMjEzMUEiPjwvZWxsaXBzZT48ZWxsaXBzZSBjeD0iMTM4IiBjeT0iMTUwIiByeD0iNi41IiByeT0iOSIgZmlsbD0iIzEyMTMxQSI+PC9lbGxpcHNlPgo8cGF0aCBkPSJNMTA2IDE3MiBxIDE0IDE0IDI4IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PC9wYXRoPgo8cGF0aCBkPSJNMjAwIDE5OCBMIDIyMiAxNDYiIHN0cm9rZT0iIzEyMTMxQSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjwvcGF0aD48Y2lyY2xlIGN4PSIyMjgiIGN5PSIxMjYiIHI9IjExIiBmaWxsPSIjRDRGMjVBIiBzdHJva2U9IiMxMjEzMUEiIHN0cm9rZS13aWR0aD0iNC41Ij48L2NpcmNsZT4KPHBhdGggZD0iTTIwNiA0MCBDIDIwOCA1OCAyMTQgNjQgMjMyIDY2IEMgMjE0IDY4IDIwOCA3NCAyMDYgOTIgQyAyMDQgNzQgMTk4IDY4IDE4MCA2NiBDIDE5OCA2NCAyMDQgNTggMjA2IDQwWiIgZmlsbD0iIzVCNEJFMCIgc3Ryb2tlPSIjMTIxMzFBIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgo8L3N2Zz4="></aside>
+<div class="line"><h2>Competitors</h2><small>Select a row for details</small></div>
 <nav></nav><div id="rows"></div><footer></footer>
 </main>
 <script type="application/json" id="data">
-{"demo":true,"title":"Онлайн-школи англійської","period":"Україна · 10–16 грудня 2026 · порівняно з 3–9 грудня","ads":true,"baseline":false,"lead":"Дві школи дають спробувати навчання безплатно.","action":"Додайте приклад уроку біля кнопки запису. Порівняйте частку відвідувачів, які записалися на заняття, з результатом початкової версії сторінки.","coverage":"Перевірено 16 грудня · Запити «англійська онлайн», «пробний урок англійської» · Meta і Google, Україна · Для однієї школи статус у Google невідомий. У демоверсії немає реальних посилань.","rows":[
-{"name":"Verb Garden","checked":true,"changes":["Перше заняття коштувало 250 грн, з 12 грудня воно безплатне."],"entrant":false,"summary":"Безплатний перший урок","active":true,"gap":false,"ad":"Meta · 4 активні відео з 12 грудня. «Спробуйте урок без оплати». Ведуть на форму запису. Google · активних не знайдено.","links":[]},
-{"name":"Talk Finch","checked":true,"changes":["14 грудня замість знижки на місяць з’явився тиждень безплатного доступу."],"entrant":false,"summary":"7 днів доступу без оплати","active":true,"gap":true,"ad":"Meta · 2 активні каруселі з 14 грудня. «Сім днів на пробу». Ведуть на сторінку тарифів. Google · відома лише історія показів.","links":[]},
-{"name":"Lingo Pier","checked":true,"changes":[],"entrant":true,"summary":"Вихід на ринок 15 грудня","active":false,"gap":false,"ad":"Meta і Google · активних оголошень за вибраними фільтрами не знайдено.","links":[]},
-{"name":"Past Simple Club","checked":true,"changes":[],"entrant":false,"summary":"Без суттєвих змін","active":false,"gap":false,"ad":"Meta і Google · активних оголошень за вибраними фільтрами не знайдено.","links":[]}
-]}
+{
+  "demo": true,
+  "title": "Online English schools",
+  "period": "Ukraine · Dec 10–16, 2026 · compared with Dec 3–9",
+  "ads": true,
+  "baseline": false,
+  "lead": "Two schools now offer a free trial.",
+  "action": "Test a sample lesson next to the booking button. Compare the share of visitors who book a class with the original page.",
+  "coverage": "Checked Dec 16 · Searches: “online English classes”, “English trial lesson” · Meta and Google, Ukraine · Google ad status unavailable for one school. The advertiser count is a confirmed minimum. This fictional example contains no live links.",
+  "rows": [
+    {
+      "name": "Verb Garden",
+      "checked": true,
+      "changes": [
+        "The first lesson dropped from UAH 250 to free on Dec 12."
+      ],
+      "entrant": false,
+      "summary": "First lesson now free",
+      "active": true,
+      "gap": false,
+      "ad": "Meta · 4 active videos since Dec 12. “Try a lesson for free.” Destination: booking form. Google · no active ads found.",
+      "links": []
+    },
+    {
+      "name": "Talk Finch",
+      "checked": true,
+      "changes": [
+        "On Dec 14, a free week replaced a discount on the first month."
+      ],
+      "entrant": false,
+      "summary": "Seven-day free trial",
+      "active": true,
+      "gap": true,
+      "ad": "Meta · 2 active carousel ads since Dec 14. “Try it for seven days.” Destination: pricing page. Google · only historical impressions are visible.",
+      "links": []
+    },
+    {
+      "name": "Lingo Pier",
+      "checked": true,
+      "changes": [],
+      "entrant": true,
+      "summary": "Entered the market on Dec 15",
+      "active": false,
+      "gap": false,
+      "ad": "Meta and Google · no active ads found with the selected filters.",
+      "links": []
+    },
+    {
+      "name": "Past Simple Club",
+      "checked": true,
+      "changes": [],
+      "entrant": false,
+      "summary": "No material changes",
+      "active": false,
+      "gap": false,
+      "ad": "Meta and Google · no active ads found with the selected filters.",
+      "links": []
+    }
+  ]
+}
 </script>
 <script>
 const q=s=>document.querySelector(s),d=JSON.parse(q('#data').textContent),r=d.rows
@@ -68,10 +122,10 @@ for(const k of ['title','period','lead','action'])q('#'+k).textContent=d[k]
 document.title=d.title
 q('footer').textContent=d.coverage
 function metric(label,value){const a=add(q('section'),'article');add(a,'small',label);add(a,'strong',value)}
-metric('Перевірено конкурентів',r.filter(x=>x.checked).length+' / '+r.length)
-if(!d.baseline){metric('Змін у відомих гравців',r.reduce((n,x)=>n+x.changes.length,0));metric('Нових гравців',r.filter(x=>x.entrant).length)}
-if(d.ads)metric('З активною рекламою',r.filter(x=>x.active).length)
-const filters=[['Усі',()=>true],...d.baseline?[]:[['Зміни',x=>x.changes.length],['Нові гравці',x=>x.entrant]],...d.ads?[['Активна реклама',x=>x.active]]:[],['Прогалини',x=>x.gap||!x.checked]]
+metric('Competitors checked',r.filter(x=>x.checked).length+' / '+r.length)
+if(!d.baseline){metric('Changes',r.reduce((n,x)=>n+x.changes.length,0));metric('New entrants',r.filter(x=>x.entrant).length)}
+if(d.ads)metric('Running ads',r.filter(x=>x.active).length)
+const filters=[['All',()=>true],...d.baseline?[]:[['Changes',x=>x.changes.length],['New entrants',x=>x.entrant]],...d.ads?[['Active ads',x=>x.active]]:[],['Data gaps',x=>x.gap||!x.checked]]
 for(const [label,test] of filters){
 const b=add(q('nav'),'button',label+' · '+r.filter(test).length)
 b.onclick=()=>{
@@ -80,7 +134,7 @@ const list=q('#rows');list.replaceChildren()
 for(const x of r.filter(test)){
 const box=add(list,'details'),s=add(box,'summary')
 add(s,'b',x.name);add(s,'p',x.summary)
-const tag=add(s,'span',!x.checked?'Не перевірено':!d.ads?'Профіль':x.active?'Є реклама':x.gap?'Неповні дані':'Активних не знайдено')
+const tag=add(s,'span',!x.checked?'Unchecked':!d.ads?'Profile':x.active?'Active ads':x.gap?'Incomplete data':'No active ads found')
 if(x.active)tag.className='hot'
 const info=add(box,'div');info.className='info'
 for(const c of x.changes)add(info,'p',c)
@@ -88,7 +142,7 @@ if(x.note)add(info,'p',x.note)
 if(d.ads)add(info,'p',x.ad)
 for(const [label,url] of x.links)if(/^https?:\/\//i.test(url)){const a=add(add(info,'p'),'a',label);a.href=url;a.rel='noreferrer';a.target='_blank'}
 }
-if(!list.children.length)add(list,'p','За цим фільтром результатів немає.')
+if(!list.children.length)add(list,'p','No competitors match this filter.')
 }}
 q('button').click()
 </script><style>

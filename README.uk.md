@@ -9,11 +9,11 @@
 
 **Competitor Watch** — безплатний скіл для ШІ-асистентів від [Alina Runs Agents](https://alinauvarova.com). Опишіть свій ринок і назвіть конкурентів або попросіть асистента знайти їх. У відповідь отримаєте огляд із датами й джерелами, інтерактивний HTML-дашборд та одну ідею, яку варто перевірити у своєму бізнесі.
 
-**[Завантажити скіл (.zip)](https://github.com/uvallie/competitor-watch/releases/latest/download/competitor-watch.zip)** · [Прочитати інструкції](SKILL.md) · [Завантажити приклад дашборда](https://github.com/uvallie/competitor-watch/releases/latest/download/dashboard.html)
+**[Завантажити скіл (.zip)](https://github.com/uvallie/competitor-watch/releases/latest/download/competitor-watch.zip)** · [Прочитати інструкції](SKILL.md) · [Завантажити приклад дашборда англійською](https://github.com/uvallie/competitor-watch/releases/latest/download/dashboard.html)
 
 ![Дашборд чотирьох вигаданих шкіл. Фільтр активної реклами, деталі пропозиції та новий гравець.](assets/demo-uk.gif)
 
-*У прикладі вигадані дані. Мову звіту обираєте ви.*
+*У прикладі вигадані дані. Сам скіл і шаблон англійською. Асистент ставить запитання вашою мовою, а мову звіту й дашборда обираєте ви.*
 
 ## Як почати
 

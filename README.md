@@ -9,11 +9,11 @@ Who changed their prices? Which competitors are running ads? What are they promi
 
 **Competitor Watch** is a free, platform-independent AI skill from [Alina Runs Agents](https://alinauvarova.com). Give your assistant a market and a few competitors, or ask it to build the shortlist. Get a report with dated sources, an interactive HTML dashboard and one idea to test.
 
-**[Download the skill (.zip)](https://github.com/uvallie/competitor-watch/releases/latest/download/competitor-watch.zip)** · [Read the instructions](SKILL.md) · [Download the sample dashboard in Ukrainian](https://github.com/uvallie/competitor-watch/releases/latest/download/dashboard.html)
+**[Download the skill (.zip)](https://github.com/uvallie/competitor-watch/releases/latest/download/competitor-watch.zip)** · [Read the instructions](SKILL.md) · [Download the sample dashboard](https://github.com/uvallie/competitor-watch/releases/latest/download/dashboard.html)
 
 ![A dashboard for four fictional schools. Filter by active ads, expand a competitor and review a new entrant.](assets/demo-en.gif)
 
-*Fictional data. The assistant can produce the report in your language.*
+*Fictional data. The skill and template are in English. The assistant asks questions in your language and can generate the report and dashboard in the language you choose.*
 
 ## Quick start
 
